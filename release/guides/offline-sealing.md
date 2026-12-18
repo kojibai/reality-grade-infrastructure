@@ -2,7 +2,7 @@
 
 `@receiz/sdk/offline` packages the existing canonical Receiz file sealer, Signature V4 and document Groth16 proof generation. `@receiz/sdk/offline/node` supplies private local file custody and loads the proof resources shipped in the package. No server is consulted during sealing or verification.
 
-Install `@receiz/sdk@129.5.0`. In Node 24:
+Install `@receiz/sdk@130.0.0`. In Node 24:
 
 ```js
 import { readFile, writeFile } from "node:fs/promises";
@@ -78,6 +78,10 @@ The device certificate authorizes canonical artifact signing. It does not create
 Qualify with networking disabled after restarting: seal supported PNG, PDF, SVG, JSON, JPEG, HEIC, WebP/GIF and ordinary text; save and reopen the exact output; verify it; reject tampered bytes. HEIC container tests do not establish physical Photos byte preservation. There is no new claim about Camera Roll transformations.
 
 ## Full KaiSigil temporal coordinates
+
+For an independent proof factory without an installed verified head or admitted account history, run `await prepareReceizKai()` from `@receiz/sdk` during connected setup. The SDK verifies the signed response. Browser proof capture can reopen that saved head offline when its counter continues. A fresh Node process needs its own preparation or a verified local source.
+
+If capture reports `KAI_RECONNECT_REQUIRED`, reconnect once, await `prepareReceizKai()` and retry. Local proof capture makes no network request. Keep the existing signer and history. A previous proof hash alone cannot supply the live coordinate.
 
 ```js
 import { createReceizNodeOfflineKaiProofFactory } from "@receiz/sdk/offline/kai/node";
