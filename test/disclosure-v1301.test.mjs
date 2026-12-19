@@ -43,7 +43,14 @@ test('the same 13 exact records bind both product trees and the two public brows
   assert.equal(b.sourceTree, source.receizSource.tree);
   assert.equal(b.tag, source.receizSource.tag);
   assert.equal(source.productHistory.tree, '005b9545a88aa73c4e518e59587540213314bac0');
-  assert.equal(alignment.upstreamCommit, b.sourceCommit);
+  assert.equal(alignment.upstreamCommit, 'c6ea3582dc32b06a935a253832f0a0694a062ae4');
+  assert.equal(alignment.upstreamCommit, source.standaloneImportSource.commit);
+  assert.equal(q.standaloneImportCommit, alignment.upstreamCommit);
+  assert.equal(source.standaloneImportSource.parent, b.sourceCommit);
+  assert.equal(source.standaloneImportSource.tree, 'ecfe128df86bf47f1b2668a5c1ca94a06e3854a3');
+  assert.deepEqual(source.standaloneImportSource.changedPaths, [
+    'docs/deferred-sealing.md', 'receiz-docs/README.md', 'receiz-docs/package.json', 'receiz-docs/test/isolation.test.ts',
+  ]);
   assert.equal(alignment.release, '130.1.0');
   assert.equal(new Set(b.files.map(f => f.source)).size, 13);
   assert.equal(b.sourceBookSha256, sha(b.files.map(f => f.source + '\0' + f.sha256 + '\n').join('')));
@@ -60,7 +67,7 @@ test('the same 13 exact records bind both product trees and the two public brows
 test('browser results refer to the mirrored verifier and preserve the negative and cold reopen cases', () => {
   const evidence = json(q.standaloneBrowserReport);
   assert.equal(evidence.verifierSha256, alignment.files.find(f => f.source === 'public/offline-verifier.html').sha256);
-  assert.equal(evidence.sourceCommit, source.receizSource.commit);
+  assert.equal(evidence.sourceCommit, source.standaloneImportSource.commit);
   assert.deepEqual(evidence.runs.map(run => run.engine), ['chromium','webkit']);
   for (const run of evidence.runs) {
     assert.equal(run.sourceCommit, evidence.sourceCommit);

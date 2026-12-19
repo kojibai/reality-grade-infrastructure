@@ -2,8 +2,8 @@
   "schema": "receiz.disclosure.release-source-inventory.v1",
   "repository": "https://github.com/kojibai/receiz",
   "tag": "v130.1.0",
-  "sourceCommit": "c6ea3582dc32b06a935a253832f0a0694a062ae4",
-  "sourceTree": "ecfe128df86bf47f1b2668a5c1ca94a06e3854a3",
+  "sourceCommit": "51fd4cb8ee2c8bb6837791cd6f6ea3f3873baf4b",
+  "sourceTree": "eddb1256998d8797e91bec96620ca44a92cea8a9",
   "sourceBookSha256": "17a973d2135a013156d00c4a0637bdea3f083983c5a1e8d5c1650e4cfcbf3774",
   "files": [
     {

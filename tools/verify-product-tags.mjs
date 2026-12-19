@@ -29,6 +29,13 @@ export function compareProductBytes(app, standalone) {
   const q = json('release/qualification.json');
   const book = json(q.sourceInventory);
   const alignment = json(q.standaloneSourceInventory);
+  const mirror = source.standaloneImportSource;
+  assert.equal(mirror.parent, source.receizSource.commit);
+  assert.equal(alignment.upstreamCommit, mirror.commit);
+  assert.equal(git(app, 'show', '-s', '--format=%P', mirror.commit).toString().trim(), mirror.parent);
+  assert.equal(git(app, 'rev-parse', mirror.commit + '^{tree}').toString().trim(), mirror.tree);
+  const changes = git(app, 'diff', '--no-renames', '--name-only', '-z', mirror.parent, mirror.commit);
+  assert.deepEqual(changes.toString().split('\0').filter(Boolean), mirror.changedPaths);
   const atApp = path => git(app, 'show', source.receizSource.commit + ':' + path);
   const atVerifier = path => git(standalone, 'show', source.productHistory.commit + ':' + path);
   assert.deepEqual(atVerifier('source-alignment.json'), read(q.standaloneSourceInventory));

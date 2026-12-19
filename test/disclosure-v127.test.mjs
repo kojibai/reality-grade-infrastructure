@@ -26,7 +26,7 @@ test('prior owner-sealed release and all archived release bytes verify offline',
  }finally{globalThis.fetch=previous;}
 });
 test('public source and coordinated package evidence preserve independent versions',async()=>{
- const source=await json('release/source.json');assert.equal(source.disclosureVersion,'1.5.0');assert.equal(source.compatibleProductVersion,'130.1.0');assert.equal(source.productHistory.tag,'v130.1.0');assert.match(source.productHistory.commit,/^[a-f0-9]{40}$/);assert.equal(source.receizSource.commit,'c6ea3582dc32b06a935a253832f0a0694a062ae4');assert.equal(source.receizSource.tree,'ecfe128df86bf47f1b2668a5c1ca94a06e3854a3');const book=await json(source.receizSource.inventory);assert.equal(book.files.length,13);for(const entry of book.files){const held=await read(entry.path);assert.equal(held.length,entry.bytes);assert.equal(sha(held),entry.sha256);}
+ const source=await json('release/source.json');assert.equal(source.disclosureVersion,'1.5.0');assert.equal(source.compatibleProductVersion,'130.1.0');assert.equal(source.productHistory.tag,'v130.1.0');assert.match(source.productHistory.commit,/^[a-f0-9]{40}$/);assert.equal(source.receizSource.commit,'51fd4cb8ee2c8bb6837791cd6f6ea3f3873baf4b');assert.equal(source.receizSource.tree,'eddb1256998d8797e91bec96620ca44a92cea8a9');const book=await json(source.receizSource.inventory);assert.equal(book.files.length,13);for(const entry of book.files){const held=await read(entry.path);assert.equal(held.length,entry.bytes);assert.equal(sha(held),entry.sha256);}
  const packages=await json('release/evidence/package-publication-v130.1.0.json');assert.equal(packages.packages.length,3);for(const p of packages.packages){assert.equal(p.version,'130.1.0');assert.match(p.integrity,/^sha512-/);}
 });
 

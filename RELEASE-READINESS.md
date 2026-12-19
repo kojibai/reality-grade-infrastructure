@@ -1,6 +1,6 @@
 # Verify disclosure v1.5.0 for Receiz v130.1.0
 
-The [source record](release/source.json) pins the Receiz application at `c6ea3582dc32b06a935a253832f0a0694a062ae4` and the standalone verifier at `6d361a0608fc140f057a18cf9ae88a83062d22bc`. Both repositories use the product label `v130.1.0`. The infrastructure disclosure keeps its independent version.
+The [source record](release/source.json) pins the Receiz application at `51fd4cb8ee2c8bb6837791cd6f6ea3f3873baf4b` and the standalone verifier at `6d361a0608fc140f057a18cf9ae88a83062d22bc`. Both repositories use the product label `v130.1.0`. The infrastructure disclosure keeps its independent version.
 
 ## Reproduce the local evidence
 
@@ -14,9 +14,13 @@ npm run conformance:sdk
 
 The tests compare the [13 release records](release/evidence/receiz-v130.1.0-source.json) across both source inventories, check the registry, reverify prior owner proofs and compare installed guides with the published SDK. The [SDK report](release/evidence/sdk-conformance-v130.1.0.json) records 15 passes. The [browser results](release/evidence/v130.1.0-offline-runtime.json) cover file verification. The [recovery tests](release/receiz/v130.1.0/v130.1.0-conformance.md) cover the separate submission flow.
 
+## Why the verifier records a second Receiz commit
+
+The [application tag](https://github.com/kojibai/receiz/releases/tag/v130.1.0) points to `51fd4cb8e`. The [standalone tag](https://github.com/kojibai/receiz_offline_verifier/tree/v130.1.0) retains the source inventory and browser receipt from its immediate Receiz successor `c6ea3582dc32b06a935a253832f0a0694a062ae4`. That revision pins the independent Academy package manager, tests the pin and updates two documents. The check enforces both trees, the direct parent and the exact four changed paths before comparing every release record and offline application. The published tag, mirror receipt and browser results retain their actual revisions.
+
 ## Check the tags before signing
 
-After the owner tags both product repositories, supply both local checkout paths in this order.
+With both tags and the Academy follow-up available locally, supply the checkout paths in this order.
 
 ```sh
 npm run verify:tags -- /path/to/receiz /path/to/receiz_offline_verifier
