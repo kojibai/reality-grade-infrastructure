@@ -1,8 +1,14 @@
 # Offline sealing
 
+## What happens after a counter reset
+
+Record, Seal and Offline Studio preserve explicit submissions as local drafts when verified Kai continuity blocks signing. Open the same tool in the same browser profile to finish. The app checks the original identity, enrolled certificate and signed predecessor before it seals at the recovered pulse. Existing Originals still verify offline.
+
+Custom SDK screens own their submission and storage lifecycle. Updating a dependency leaves that interface unchanged. Keep successful offline issuance on its existing path. On a confirmed pre-signing Kai interruption, retain the exact input under the original identity. Reconcile verified history before a fresh capture. Never assign the offline tap a reconstructed timestamp or replay an operation with an uncertain signing outcome.
+
 `@receiz/sdk/offline` packages the existing canonical Receiz file sealer, Signature V4 and document Groth16 proof generation. `@receiz/sdk/offline/node` supplies private local file custody and loads the proof resources shipped in the package. No server is consulted during sealing or verification.
 
-Install `@receiz/sdk@130.0.0`. In Node 24:
+Install `@receiz/sdk@130.1.0`. In Node 24:
 
 ```js
 import { readFile, writeFile } from "node:fs/promises";

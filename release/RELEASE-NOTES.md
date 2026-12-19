@@ -1,17 +1,25 @@
-# Disclosure v1.4.0 · Receiz v130.0.0
+# v1.5.0 · Keep the work on both sides of the signature
 
-**The Original can outlive the app. Now the application can outlive its host.**
+**Your work survives the restart. Your proof outlives the app. Your application outlives its host.**
 
-## What a replacement host can recover
+## Submit once, even when the phone loses continuity
 
-A booking survived an interruption after payment. A cold reader recovered the wallet evidence and completed the booking once. The [tagged release](receiz/v130.0.0/v130.0.0.md) explains the isolated exercise and the separate exchange between private Supabase and Render storage.
+The driver taps Seal after the phone restarts outside coverage. Going offline alone leaves normal local sealing intact. If the restart breaks the device’s verified Kai interval, Receiz saves the submitted photo and note together as an unsealed draft. The driver sees that state immediately and retains the choice to cancel before signing starts.
 
-With both transports unavailable, a holder appended an entry offline. An interrupted upload left the prior head intact. Readers recovered independently through each provider and carried a third entry back in the other direction. Five stores reopened at the same verified head. A corrupted response failed verification. The application transferred synthetic events with test keys. Production migration and financial writer selection remain separate.
+The driver returns to coverage and reopens the same tool under the original identity. The signer verifies its history, checks that the saved point still belongs to that history and seals the submission at the recovered pulse. The driver saves the signed Original. A changed device calendar supplies no timestamp for the gap.
 
-## What a device retains
+[Read the recovery contract](receiz/v130.1.0/v130.1.0-product-truth.md) · [Check cancellation, competing tabs and tampered history](receiz/v130.1.0/v130.1.0-conformance.md)
 
-Record and Seal verified offline after signed Kai recovery. The tagged WebKit checks used calendar years twenty years apart. The two hosts supplied continuity independently of the Action Ledger after one approved UTC observation on the first host. A recovered head supplies a coordinate. The holder retains signing custody.
+## Give the customer evidence that travels
 
-## Reproduce the checks
+The customer opens the signed file on another device. The verifier checks the bytes and signature without a call to the issuer. The file carries its own history. Changing hosts, closing an account or losing a URL leaves that saved Original intact.
 
-[Build with SDK 130](BUILDING.md), inspect the [13 source records](evidence/receiz-v130.0.0-source.json) and compare the [three published distributions](evidence/package-publication-v130.0.0.json). The v127 registry, historical census and captured reports keep their original scope. The [preceding owner proof](history/v1.3.0/release/attestation.json) travels with its complete inventory.
+Chrome and WebKit each opened five fresh contexts. Each accepted a sealed handoff file, rejected an unsigned file, accepted a PNG receipt and a signed PDF, and reopened the original handoff successfully. [Inspect the ten results](evidence/v130.1.0-offline-runtime.json).
+
+## Continue a business operation after its host disappears
+
+The v130 booking exercise follows a different interruption. Payment completes. The booking host stops. A replacement that holds the reservation verifies the customer’s Wallet Original and completes one booking from that payment. The holder keeps evidence of the completed step. The replacement continues from it.
+
+This release carries that earlier [evidence](receiz/v130.0.0/v130.0.0-conformance.md) forward. Deferred sealing handles explicit proof submissions. It never replays a payment, transfer or Settlement operation.
+
+[Build with the published packages](BUILDING.md) · [Review the release book](receiz/v130.1.0/v130.1.0.md)

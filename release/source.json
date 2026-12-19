@@ -1,25 +1,26 @@
 {
   "schema": "receiz.disclosure.source.v1",
-  "disclosureVersion": "1.4.0",
-  "compatibleProductVersion": "130.0.0",
+  "disclosureVersion": "1.5.0",
+  "compatibleProductVersion": "130.1.0",
   "productHistory": {
     "repository": "https://github.com/kojibai/receiz_offline_verifier",
-    "tag": "v130.0.0",
-    "commit": "92315a5ad77fde417e292d40fb7d31f1909c683c",
-    "tagMeaning": "product release identifier and verified standalone Git tag at productHistory.commit",
-    "standaloneGitTag": "v130.0.0",
-    "canonicalProductRepository": "https://github.com/kojibai/receiz"
+    "tag": "v130.1.0",
+    "commit": "6d361a0608fc140f057a18cf9ae88a83062d22bc",
+    "tagMeaning": "Required standalone tag at productHistory.commit. Verify both Git references before owner signing.",
+    "standaloneGitTag": "v130.1.0",
+    "canonicalProductRepository": "https://github.com/kojibai/receiz",
+    "tree": "005b9545a88aa73c4e518e59587540213314bac0"
   },
   "previousDisclosure": {
-    "version": "1.3.0",
-    "commit": "81532462fd0fd6594dc172cb7b5c103ab21ce416"
+    "version": "1.4.0",
+    "commit": "9291ce7c1130f806bb85d09e6fb404b834ceaf2f"
   },
   "scope": "Public disclosure inventory, captured endpoint evidence, selected public SDK documentation and existing read-only audit composition. Not a full private-code audit or exhaustive current primitive census.",
   "receizSource": {
     "repository": "https://github.com/kojibai/receiz",
-    "tag": "v130.0.0",
-    "commit": "7621ae640d67770e8616e23145d3217f79f13b65",
-    "tree": "f6654099f05d79afae34aebe426829d9422f1740",
-    "inventory": "release/evidence/receiz-v130.0.0-source.json"
+    "tag": "v130.1.0",
+    "commit": "c6ea3582dc32b06a935a253832f0a0694a062ae4",
+    "tree": "ecfe128df86bf47f1b2668a5c1ca94a06e3854a3",
+    "inventory": "release/evidence/receiz-v130.1.0-source.json"
   }
 }

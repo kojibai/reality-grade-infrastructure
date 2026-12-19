@@ -1,9 +1,27 @@
-# Building with Receiz 130
+# Build a workflow that survives interruption
 
-Install the exact public `@receiz/sdk@130.0.0` dependency through `npm ci --ignore-scripts`. The lock retains the published archive integrity and Underscore1.13.8 override; no file/link/workspace substitute is used. SDK/MCP/AI publication receipts are preserved in `evidence/package-publication-v130.0.0.json`.
+Install the published SDK for a custom application.
 
-Run `npm test`, `npm run conformance:sdk` and `npm run verify:release` with Node 24. Current SDK conformance is captured in `evidence/sdk-conformance-v130.0.0.json`; old reports remain at their original coordinates. The full tagged release book supplies the integration, compatibility, migration, product-truth, process and conformance details.
+```sh
+pnpm add @receiz/sdk@130.1.0
+```
 
-SDK artifact verification, sealed ownership, carried history, local intelligence and Kai are implemented primitives. Package installation and a matching Source hash do not authorize custody, Settlement or release approval. Verify the enclosing Receiz proof first, then project its carried payload.
+Use the [offline sealing guide](guides/offline-sealing.md) for the concrete imports, file types and verification calls. The [package receipt](evidence/package-publication-v130.1.0.json) identifies the SDK, MCP Server and AI Skills archives by digest.
 
-This public disclosure adds no application first-paint work, network authority, signing service or runtime dependency to Receiz. Current Source and read-only audit evidence do not imply hosted deployment, complete private-code audit or full cutover.
+## Choose the integration
+
+- **Hosted Record and Seal** run the submission flow directly. Open an updated installed app online once to receive its new shell.
+- **Standalone Studio** runs from the downloaded HTML. Finish pending work in the original tool and browser profile before replacing a copy or clearing its data.
+- **Custom applications** use the SDK for proof operations. The application owns durable draft storage, cancellation and recovery. Installing the package alone leaves an existing screen’s behavior intact.
+
+## Preserve the signer’s intent
+
+1. Try immediate issuance from verified local custody. Network status alone never queues the work.
+2. When verified Kai continuity blocks issuance, retain the exact submitted input, original identity, enrolled signer and verified history reference. Display the unsealed state after storage succeeds. If storage fails, keep the input available and tell the holder to preserve it.
+3. On recovery under that same custody, check the certificate, signature and history. For an advanced head, follow verified parents back to the saved commitment. Stop for review on a conflict or uncertain signature.
+4. Claim the submission once across competing tabs. Sign at the recovered pulse. Offer the signed bytes for download and reopen those same bytes offline.
+5. Hand the Original to a second reader and verify it. Keep the signed copy before removing any retained result.
+
+A draft stays in its original browser profile. A saved Original travels independently. The [migration guide](receiz/v130.1.0/v130.1.0-migration.md) preserves existing files and proof histories.
+
+[Inspect the source inventory](evidence/receiz-v130.1.0-source.json) · [Reproduce the local checks](../RELEASE-READINESS.md)

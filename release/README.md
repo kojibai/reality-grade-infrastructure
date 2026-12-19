@@ -1,9 +1,11 @@
-# Disclosure release boundary
+# What v1.5.0 discloses
 
-Disclosure **1.4.0** accompanies product **130.0.0**. [source.json](source.json) binds the published Receiz tag and the separately committed standalone verifier. [evidence/receiz-v130.0.0-source.json](evidence/receiz-v130.0.0-source.json) enumerates all 13 tagged release-family files and their exact imported bytes. [qualification.json](qualification.json) separates source, package/consumer evidence, the release-proof locator and deployment status.
+[Receiz v130.1.0](receiz/v130.1.0/v130.1.0.md) preserves submitted work through a break in Kai continuity. This disclosure connects that experience to the [source commits](source.json), [published packages](evidence/package-publication-v130.1.0.json) and [local evidence](qualification.json).
 
-The complete v1.3.0 repository tree and owner proof are preserved under history/v1.3.0. Earlier releases, captured reports and the v127 registry/census/catalog retain their original Source, signatures and scope.
+The [application inventory](evidence/receiz-v130.1.0-source.json) lists 13 records with their paths, byte lengths and SHA-256 digests. The [standalone inventory](evidence/v130.1.0-standalone-source.json) independently names the same release records and application revision. The [browser receipt](evidence/v130.1.0-offline-runtime.json) identifies the exact verifier that opened the test files.
 
-The existing owner-sealed payload binds the clean candidate commit/tree, tagged canonical Source, exact product-history coordinate, scope and every disclosure file. The following release commit adds only the current attestation. inventory() excludes that containing file to avoid self-hashing; all historical attestations remain included. Any changed disclosed byte requires a successor proof.
+The SDK guides mirror the published archive. The v127 registry, census, 1,476-entry catalog and earlier endpoint reports retain their original measurement scope. This public selection excludes private code, signing custody and customer data. The earlier provider exchange used isolated synthetic events. It establishes no production migration.
 
-The verifier reuses the published @receiz/sdk@130.0.0 and the pinned governance owner/source chain. No signing service, root override, replacement owner or arbitrary issuer is admitted. Private signing custody stays outside this public repository.
+The [previous disclosure](history/v1.4.0/README.md) retains its own [owner proof](history/v1.4.0/release/attestation.json). The current verifier checks the designated owner, carried governance history and every file against the signed inventory. It excludes only the current containing attestation to avoid self-hashing. Changes to disclosed bytes require a successor proof.
+
+[Qualification and signing order](../RELEASE-READINESS.md)

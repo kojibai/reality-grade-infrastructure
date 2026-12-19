@@ -1,16 +1,20 @@
 {
   "schema": "receiz.disclosure.qualification.v1",
-  "disclosureVersion": "1.4.0",
-  "compatibleProductVersion": "130.0.0",
-  "receizSourceCommit": "7621ae640d67770e8616e23145d3217f79f13b65",
-  "standaloneSourceCommit": "92315a5ad77fde417e292d40fb7d31f1909c683c",
-  "sourceInventory": "release/evidence/receiz-v130.0.0-source.json",
-  "packagePublication": "release/evidence/package-publication-v130.0.0.json",
-  "sdkConsumerReport": "release/evidence/sdk-conformance-v130.0.0.json",
+  "disclosureVersion": "1.5.0",
+  "compatibleProductVersion": "130.1.0",
+  "receizSourceCommit": "c6ea3582dc32b06a935a253832f0a0694a062ae4",
+  "standaloneSourceCommit": "6d361a0608fc140f057a18cf9ae88a83062d22bc",
+  "sourceInventory": "release/evidence/receiz-v130.1.0-source.json",
+  "packagePublication": "release/evidence/package-publication-v130.1.0.json",
+  "sdkConsumerReport": "release/evidence/sdk-conformance-v130.1.0.json",
   "releaseProof": "release/attestation.json",
   "releaseProofRequirement": "Verify the existing designated-owner proof and exact current inventory with npm run verify:release. This document is not signature authority.",
   "historical12Inventory": "release/history-index/v1.2.0.json",
   "deployment": "not-performed",
   "hostedCutover": "not-qualified",
-  "historical13Inventory": "release/history-index/v1.3.0.json"
+  "historical13Inventory": "release/history-index/v1.3.0.json",
+  "historical14Inventory": "release/history-index/v1.4.0.json",
+  "standaloneBrowserReport": "release/evidence/v130.1.0-offline-runtime.json",
+  "standaloneSourceInventory": "release/evidence/v130.1.0-standalone-source.json",
+  "tagVerification": "npm run verify:tags -- <receiz> <receiz_offline_verifier>"
 }
