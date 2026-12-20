@@ -1,39 +1,45 @@
-# Verify disclosure v1.5.0 for Receiz v130.1.0
+# Verify disclosure v1.6.0 for Receiz v130.2.0
 
-The [source record](release/source.json) pins the Receiz application at `51fd4cb8ee2c8bb6837791cd6f6ea3f3873baf4b` and the standalone verifier at `6d361a0608fc140f057a18cf9ae88a83062d22bc`. Both repositories use the product label `v130.1.0`. The infrastructure disclosure keeps its independent version.
+The [source record](release/source.json) pins the two product revisions. The same Receiz revision supplies all four standalone applications and the complete release book. The disclosure keeps its own version number.
 
-## Reproduce the local evidence
+| Repository | Required product tag | Exact commit |
+| --- | --- | --- |
+| Receiz | `v130.2.0` | `c7736fe3ca74f70b13f12c4ad02592e6a5048b93` |
+| Offline Verifier | `v130.2.0` | `b3aee408d107b98bbc62bdbef9d6c0fae652b6d1` |
 
-Run with Node 24 from the disclosure root.
+These coordinates identify the expected tags. The [npm publication receipt](release/evidence/package-publication-v130.2.0.json) establishes package delivery only. Check the Git references independently.
+
+## 1. Reproduce the local evidence
+
+Run from the disclosure root with Node 24. Supply the Receiz and Offline Verifier checkout paths in that order.
 
 ```sh
 npm ci --ignore-scripts
 npm test
 npm run conformance:sdk
+npm run verify:sources -- /path/to/receiz /path/to/receiz_offline_verifier
 ```
 
-The tests compare the [13 release records](release/evidence/receiz-v130.1.0-source.json) across both source inventories, check the registry, reverify prior owner proofs and compare installed guides with the published SDK. The [SDK report](release/evidence/sdk-conformance-v130.1.0.json) records 15 passes. The [browser results](release/evidence/v130.1.0-offline-runtime.json) cover file verification. The [recovery tests](release/receiz/v130.1.0/v130.1.0-conformance.md) cover the separate submission flow.
+The [source check](tools/verify-product-sources.mjs) reads the two pinned Git trees directly. It compares the [13 records](release/evidence/receiz-v130.2.0-source.json), all application copies, five assets and the captured browser receipt. It runs before either tag exists. The [SDK checks](release/evidence/sdk-conformance-v130.2.0.json) record 15 passes with zero network and database calls. The [browser checks](release/evidence/v130.2.0-offline-runtime.json) cover cold file verification. The [device handoff](release/receiz/v130.2.0/v130.2.0-conformance.md) has a separate test scope.
 
-## Why the verifier records a second Receiz commit
+## 2. Verify both product releases before signing
 
-The [application tag](https://github.com/kojibai/receiz/releases/tag/v130.1.0) points to `51fd4cb8e`. The [standalone tag](https://github.com/kojibai/receiz_offline_verifier/tree/v130.1.0) retains the source inventory and browser receipt from its immediate Receiz successor `c6ea3582dc32b06a935a253832f0a0694a062ae4`. That revision pins the independent Academy package manager, tests the pin and updates two documents. The check enforces both trees, the direct parent and the exact four changed paths before comparing every release record and offline application. The published tag, mirror receipt and browser results retain their actual revisions.
-
-## Check the tags before signing
-
-With both tags and the Academy follow-up available locally, supply the checkout paths in this order.
+Check each product release at its final revision. Publish the product tags on those exact commits and verify the remote targets. Fetch the references into the local checkouts and run the command below. If either revision changes, rebuild the affected evidence and repeat the checks before signing.
 
 ```sh
 npm run verify:tags -- /path/to/receiz /path/to/receiz_offline_verifier
 ```
 
-The command resolves both tags to their pinned commits and trees, compares the 13 tagged release-family files and checks the exact offline applications. An absent or mismatched tag stops qualification. Source coordinates alone never establish that someone published a tag.
+The check resolves both tags, validates their commits and trees, and compares all 13 tagged release-family files and the standalone distribution. An absent or mismatched tag stops qualification. A release description alone supplies no Git reference.
 
-## Verify the enclosing proof
+## 3. Seal and verify the disclosure
 
-The designated owner signs the clean candidate through the existing Receiz governance workflow after the checks pass. The signature binds the candidate commit, tree and complete file inventory. The release commit adds only `release/attestation.json`. Verify the signed inventory before publishing the disclosure tag.
+The designated owner signs the clean, committed disclosure candidate through the existing Receiz governance workflow from the pinned application revision. The signature binds the candidate commit, tree and complete file inventory. Keep the signing identity and passphrase outside the repository. The signed follow-up commit adds only `release/attestation.json`.
 
 ```sh
 npm run verify:release
 ```
 
-An absent current signature leaves a candidate. The [v1.4.0 signature](release/history/v1.4.0/release/attestation.json) covers only its original inventory. Keep the signing identity and passphrase outside the repository. Product deployment, live smoke results and application attestation each require independent evidence.
+Verify the signed inventory again from that commit. Publish disclosure tag `v1.6.0` at the signed commit. An absent current signature leaves a candidate. The [v1.5.0 owner proof](release/history/v1.5.0/release/attestation.json) covers its own 1,489 files. Its preserved archive includes the signature as file 1,490.
+
+The application’s own release freeze, build, approval, attestation, deployment and live smoke results each require separate evidence.

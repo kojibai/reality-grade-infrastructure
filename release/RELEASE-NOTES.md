@@ -1,25 +1,23 @@
-# v1.5.0 · Keep the work on both sides of the signature
+# v1.6.0 · The receiver becomes the next sender
 
-**Your work survives the restart. Your proof outlives the app. Your application outlives its host.**
+**The Original outlives the app. Now the application outlives its host.**
 
-## Submit once, even when the phone loses continuity
+## Keep the work. Keep the proof. Carry the history.
 
-The driver taps Seal after the phone restarts outside coverage. Going offline alone leaves normal local sealing intact. If the restart breaks the device’s verified Kai interval, Receiz saves the submitted photo and note together as an unsealed draft. The driver sees that state immediately and retains the choice to cancel before signing starts.
+In v130, a booking host stops after payment. Its replacement checks the Wallet Original and the reservation it already holds. [One debit. One booking.](receiz/v130.0.0/v130.0.0-conformance.md)
 
-The driver returns to coverage and reopens the same tool under the original identity. The signer verifies its history, checks that the saved point still belongs to that history and seals the submission at the recovered pulse. The driver saves the signed Original. A changed device calendar supplies no timestamp for the gap.
+In v130.1, the interruption comes earlier. A phone restarts before a delivery photo is signed. The enrolled browser [retains the unsealed submission](receiz/v130.1.0/v130.1.0-product-truth.md). The original signer checks the history and seals the work at the recovered pulse.
 
-[Read the recovery contract](receiz/v130.1.0/v130.1.0-product-truth.md) · [Check cancellation, competing tabs and tampered history](receiz/v130.1.0/v130.1.0-conformance.md)
+In v130.2, the person with the evidence carries the next handoff. Two devices pair over Wi-Fi with the internet disconnected. Each holder approves sharing public history. Each receiver verifies and keeps the exact Originals and standalone KaiSigils. Shut down the first device. The second reopens alone, creates a KaiSigil and passes the verified history on.
 
-## Give the customer evidence that travels
+## Bring the history to another host
 
-The customer opens the signed file on another device. The verifier checks the bytes and signature without a call to the issuer. The file carries its own history. Changing hosts, closing an account or losing a URL leaves that saved Original intact.
+A holder selects one public Ledger Original and approves publication at a configured installation. A second Crystal verifies and retains that same file alongside its own history. Neither installation needs the first device to stay connected. Independent Ledgers retain distinct histories. A conflicting history never displaces an accepted one. Private signing custody and unsealed submissions stay with their holders.
 
-Chrome and WebKit each opened five fresh contexts. Each accepted a sealed handoff file, rejected an unsigned file, accepted a PNG receipt and a signed PDF, and reopened the original handoff successfully. [Inspect the ten results](evidence/v130.1.0-offline-runtime.json).
+## What the evidence establishes
 
-## Continue a business operation after its host disappears
+The [local exercise](receiz/v130.2.0/v130.2.0-conformance.md) uses a temporary signing root. The two file-based profiles exchange history with zero HTTP requests. A third browser uses a test adapter to reach the Crystal handlers. On reopen it holds **two Ledger histories, three Originals and four KaiSigils**. The [ten standalone checks](evidence/v130.2.0-offline-runtime.json) cover a different operation, offline file verification.
 
-The v130 booking exercise follows a different interruption. Payment completes. The booking host stops. A replacement that holds the reservation verifies the customer’s Wallet Original and completes one booking from that payment. The holder keeps evidence of the completed step. The replacement continues from it.
+Calendar edits add no time to the local reader. The proof binds the coordinate and declared predecessor. An interval without observation earns zero elapsed credit. Actions requiring a live observation retain the signed challenge protocol. Physical phones, public routing and production failover require separate checks.
 
-This release carries that earlier [evidence](receiz/v130.0.0/v130.0.0-conformance.md) forward. Deferred sealing handles explicit proof submissions. It never replays a payment, transfer or Settlement operation.
-
-[Build with the published packages](BUILDING.md) · [Review the release book](receiz/v130.1.0/v130.1.0.md)
+[Build it locally](BUILDING.md) · [Release book](receiz/v130.2.0/v130.2.0.md) · [Review the evidence](../RELEASE-READINESS.md)

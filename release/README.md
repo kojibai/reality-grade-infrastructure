@@ -1,11 +1,11 @@
-# What v1.5.0 discloses
+# What v1.6.0 discloses
 
-[Receiz v130.1.0](receiz/v130.1.0/v130.1.0.md) preserves submitted work through a break in Kai continuity. This disclosure connects that experience to the [source commits](source.json), [published packages](evidence/package-publication-v130.1.0.json) and [local evidence](qualification.json).
+[Receiz v130.2.0](receiz/v130.2.0/v130.2.0.md) lets the person who receives a public Ledger Original continue from their verified copy. This disclosure connects the [implementation revisions](source.json), [published packages](evidence/package-publication-v130.2.0.json) and [local checks](qualification.json).
 
-The [application inventory](evidence/receiz-v130.1.0-source.json) lists 13 records with their paths, byte lengths and SHA-256 digests. The [standalone inventory](evidence/v130.1.0-standalone-source.json) names the same 13 records and the exact follow-up revision used for the mirror. The application tag and that revision carry identical public files. The [comparison](../RELEASE-READINESS.md) explains the four Academy and documentation changes. The [browser receipt](evidence/v130.1.0-offline-runtime.json) identifies the exact verifier that opened the test files.
+The [application inventory](evidence/receiz-v130.2.0-source.json) lists 13 release records with paths, lengths and SHA-256 digests. The [standalone inventory](evidence/v130.2.0-standalone-source.json) binds the same records and the four exact applications, including the Offline Verifier, Studio, Sports verifier and Settlement. Each standalone file matches the same Receiz commit. The [browser receipt](evidence/v130.2.0-offline-runtime.json) covers Offline Verifier.
 
-The SDK guides mirror the published archive. The v127 registry, census, 1,476-entry catalog and earlier endpoint reports retain their original measurement scope. This public selection excludes private code, signing custody and customer data. The earlier provider exchange used isolated synthetic events. It establishes no production migration.
+The [three SDK guides](evidence/sdk1302-guide-sources.json) mirror published package bytes. The v127 registry, census, 1,476-entry catalog and earlier endpoint reports retain their original measurement scope. The public selection excludes private code, signing material and user records.
 
-The [previous disclosure](history/v1.4.0/README.md) retains its own [owner proof](history/v1.4.0/release/attestation.json). The current verifier checks the designated owner, carried governance history and every file against the signed inventory. It excludes only the current containing attestation to avoid self-hashing. Changes to disclosed bytes require a successor proof.
+The [previous disclosure](history/v1.5.0/README.md) retains its [owner proof](history/v1.5.0/release/attestation.json). The [history index](history-index/v1.5.0.json) lists the exact files. The enclosing owner proof establishes the signed inventory.
 
 [Qualification and signing order](../RELEASE-READINESS.md)

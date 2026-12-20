@@ -8,7 +8,7 @@ Custom SDK screens own their submission and storage lifecycle. Updating a depend
 
 `@receiz/sdk/offline` packages the existing canonical Receiz file sealer, Signature V4 and document Groth16 proof generation. `@receiz/sdk/offline/node` supplies private local file custody and loads the proof resources shipped in the package. No server is consulted during sealing or verification.
 
-Install `@receiz/sdk@130.1.0`. In Node 24:
+Install `@receiz/sdk@130.2.0`. In Node 24:
 
 ```js
 import { readFile, writeFile } from "node:fs/promises";
@@ -82,6 +82,40 @@ Paths must remain inside the configured workspace. Existing output files are nev
 The device certificate authorizes canonical artifact signing. It does not create a Receiz ID, confer another person's ownership, admit a transfer, or execute settlement. Those operations retain their existing proof boundaries. No root signing key or server credential is shipped. Node custody contains a device private key in a mode-0600 file and must remain private; browser custody uses IndexedDB.
 
 Qualify with networking disabled after restarting: seal supported PNG, PDF, SVG, JSON, JPEG, HEIC, WebP/GIF and ordinary text; save and reopen the exact output; verify it; reject tampered bytes. HEIC container tests do not establish physical Photos byte preservation. There is no new claim about Camera Roll transformations.
+
+## Local Kai from a public Ledger Original
+
+Open `examples/kai-peer.html` from the SDK package in two browsers. Keep an exact public Ledger Original signed under the pinned roots. One holder opens it, chooses Invite and shares the invitation directly. The second accepts and returns the reply. The first accepts that reply. Compare the codes, then choose Send history and approve receipt. The direct exchange includes all public Ledger Originals and standalone KaiSigils in this example. Each holder sends separately. Save exact files before clearing storage.
+
+The browser verifies both signatures, keeps independent Ledgers separate and advances the first opened Ledger only along a verified extension. It stores exact files in IndexedDB, verifies KaiSigil links in predecessor order and rejects conflicting settled records. A standalone KaiSigil has no intrinsic attachment to a Ledger entry. Files opened from disk use no HTTP. Serve the same page over HTTPS alongside your own `/api/ledger/proof` route to read published Originals or authorize publication of one selected Original. Pair or export files to move between browser profiles and origins. The example never sends private custody or server credentials.
+
+```js
+import { readFile } from "node:fs/promises";
+import { prepareReceizKai, receizKaiNow, admitReceizKksV1ProofCoordinate } from "@receiz/sdk";
+import { createReceizNodeOfflineKaiProofFactory } from "@receiz/sdk/offline/kai/node";
+
+const ledgerOriginal = await readFile("public-ledger.receizbundle");
+await prepareReceizKai({ ledgerOriginal });
+const local = receizKaiNow({ scope: "local" });
+const prove = await createReceizNodeOfflineKaiProofFactory();
+const first = await prove({ scope: "local" });
+const next = await prove({ scope: "local", previousCoordinate: first });
+await admitReceizKksV1ProofCoordinate(next, {
+  expectedPreviousKaiSigilProofHead: first.kaiSigil.proofHead,
+  minimumExclusiveKaiUpulse: first.kaiUpulse,
+});
+```
+
+Keep the SDK and factory together in one runtime. A browser uses the factory below with the same proof arguments. The plain local reading reports `unobserved: true` when it relies on the carried interval alone. The prover opens the verified source directly. It accepts no pulse, date or predecessor hash in local scope. A predecessor ahead of the observed local head stays historical until verified continuity reaches it. Never promote the local result into an expiry, grant or Settlement clock.
+
+Choose once before preparation in each JavaScript realm, including workers.
+
+- `prepareReceizKai({ ledgerOriginal })` selects local-only recovery and verifies both the enclosing Original and the signed statement. Store and reopen the strongest exact Original. The SDK retains the selected lineage in memory. Each cold runtime needs its own source.
+- `prepareReceizKai({ recovery: "local-only" })` forbids hosted requests. With no usable live observation, preparation reports `KAI_RECONNECT_REQUIRED`. A held Original still opens through the first option.
+- `prepareReceizKai({ recovery: (challenge, signal) => readSignedHead(challenge, signal) })` uses the application’s transport. Return the signed reply unchanged. Keep any Crystal credential on your server. The SDK checks the fresh challenge under its existing V4 roots. Reuse the same callback. Failure never selects a different endpoint.
+- No options retains the default hosted recovery path for unconfigured clients. A new deployment needs a verified source or a qualifying signer to begin.
+
+For standalone MCP set `RECEIZ_KAI_LEDGER_ORIGINAL` to the absolute path of the public bundle before launch. Explicit signer and identity custody take precedence. Call `receiz_offline_kai_proof({})` and pass the returned complete coordinate as `previousCoordinate` for a successor. The model never selects the file path or the signer.
 
 ## Full KaiSigil temporal coordinates
 
