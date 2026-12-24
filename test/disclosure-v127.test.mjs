@@ -7,7 +7,7 @@ import {verifyProofNativeReleaseAttestation,GOVERNANCE_OWNER,LEGACY_GOVERNANCE_M
 const read=path=>readFile(new URL('../'+path,import.meta.url));
 const json=async path=>JSON.parse(await read(path));
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
-test('current registry, predecessor, census and catalog bind the installed SDK 130 with inherited historical v127 registry',async()=>{
+test('current registry, predecessor, census and catalog bind the installed SDK 131 with inherited historical v127 registry',async()=>{
  const registry=await json('release/laws/v127.0.0-constitution-registry.json');
  const digest=(await read('release/laws/v127.0.0-constitution-registry.digest')).toString().trim();
  assert.equal(registry.version,'127.0.0');assert.equal(sha(canonicalizeReceizConstitution(registry)),digest);assert.equal(digest,RECEIZ_CURRENT_REGISTRY_DIGEST);
@@ -26,8 +26,8 @@ test('prior owner-sealed release and all archived release bytes verify offline',
  }finally{globalThis.fetch=previous;}
 });
 test('public source and coordinated package evidence preserve independent versions',async()=>{
- const source=await json('release/source.json');assert.equal(source.disclosureVersion,'1.6.0');assert.equal(source.compatibleProductVersion,'130.2.0');assert.equal(source.productHistory.tag,'v130.2.0');assert.match(source.productHistory.commit,/^[a-f0-9]{40}$/);assert.equal(source.receizSource.commit,'c7736fe3ca74f70b13f12c4ad02592e6a5048b93');assert.equal(source.receizSource.tree,'42431026016d35dade34eef73d4d0a7136bd55e3');const book=await json(source.receizSource.inventory);assert.equal(book.files.length,13);for(const entry of book.files){const held=await read(entry.path);assert.equal(held.length,entry.bytes);assert.equal(sha(held),entry.sha256);}
- const packages=await json('release/evidence/package-publication-v130.2.0.json');assert.equal(packages.packages.length,3);for(const p of packages.packages){assert.equal(p.version,'130.2.0');assert.match(p.integrity,/^sha512-/);}
+ const source=await json('release/source.json');assert.equal(source.disclosureVersion,'1.7.0');assert.equal(source.compatibleProductVersion,'131.0.0');assert.equal(source.productHistory.tag,'v131.0.0');assert.match(source.productHistory.commit,/^[a-f0-9]{40}$/);assert.equal(source.receizSource.commit,'aca579ade6c6e5e69ffb74a952284625d99300cb');assert.equal(source.receizSource.tree,'0a6670026452130cba34ba876e64b8acb1f66328');const book=await json(source.receizSource.inventory);assert.equal(book.files.length,8);for(const entry of book.files){const held=await read(entry.path);assert.equal(held.length,entry.bytes);assert.equal(sha(held),entry.sha256);}
+ const packages=await json('release/evidence/package-publication-v131.0.0.json');assert.equal(packages.packages.length,3);for(const p of packages.packages){assert.equal(p.version,'131.0.0');assert.match(p.integrity,/^sha512-/);}
 });
 
 test('v1.1.0 complete signed inventory remains byte-exact',async()=>{
@@ -54,7 +54,7 @@ test('v1.3.0 complete signed inventory remains byte-exact',async()=>{
 
 test('release readiness and source distinguish product label from standalone Git ref',async()=>{
  const source=await json('release/source.json');
- assert.equal(source.productHistory.standaloneGitTag,'v130.2.0');
+ assert.equal(source.productHistory.standaloneGitTag,'v131.0.0');
  assert.equal((await json('release/qualification.json')).standaloneSourceCommit,source.productHistory.commit);
  assert.equal(source.productHistory.tagMeaning,'Required standalone tag at productHistory.commit. Verify both Git references before owner signing.');
  assert.equal(source.productHistory.canonicalProductRepository,source.receizSource.repository);
@@ -63,19 +63,19 @@ test('release readiness and source distinguish product label from standalone Git
  assert(!readiness.includes('signer is not executed'));
  assert(readiness.includes('npm run verify:release'));
  assert(readiness.includes('release/attestation.json'));
- assert(readiness.includes('13 tagged release-family files'));
+ assert(readiness.includes('8 tagged release-family files'));
 });
 
-test('SDK 130 evidence and guide bytes match the published distribution',async()=>{
+test('SDK 131 evidence and guide bytes match the published distribution',async()=>{
  const source=await json('release/source.json');
- assert.equal(source.productHistory.commit,'b3aee408d107b98bbc62bdbef9d6c0fae652b6d1');
+ assert.equal(source.productHistory.commit,'c3e7093c2df47bf89dcedd1200bbd95579500cc3');
  const q=await json('release/qualification.json');
  const report=await json(q.sdkConsumerReport);
  assert.equal(report.ok,true);
  assert.equal(report.sdkVersion,source.compatibleProductVersion);
  const sdk=(await json(q.packagePublication)).packages.find(p=>p.name==='@receiz/sdk');
  assert.equal(sdk.integrity,(await json('package-lock.json')).packages['node_modules/@receiz/sdk'].integrity);
- const guides=await json('release/evidence/sdk1302-guide-sources.json');
+ const guides=await json('release/evidence/sdk1310-guide-sources.json');
  assert.equal(guides.sdkArchiveSha256,sdk.sha256);
  assert.equal(guides.files.length,3);
  for(const item of guides.files){

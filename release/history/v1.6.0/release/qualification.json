@@ -1,0 +1,23 @@
+{
+  "schema": "receiz.disclosure.qualification.v1",
+  "disclosureVersion": "1.6.0",
+  "compatibleProductVersion": "130.2.0",
+  "receizSourceCommit": "c7736fe3ca74f70b13f12c4ad02592e6a5048b93",
+  "standaloneSourceCommit": "b3aee408d107b98bbc62bdbef9d6c0fae652b6d1",
+  "sourceInventory": "release/evidence/receiz-v130.2.0-source.json",
+  "packagePublication": "release/evidence/package-publication-v130.2.0.json",
+  "sdkConsumerReport": "release/evidence/sdk-conformance-v130.2.0.json",
+  "releaseProof": "release/attestation.json",
+  "releaseProofRequirement": "Verify the existing designated-owner proof and exact current inventory with npm run verify:release. This document is not signature authority.",
+  "historical12Inventory": "release/history-index/v1.2.0.json",
+  "deployment": "not-verified",
+  "hostedCutover": "not-qualified",
+  "historical13Inventory": "release/history-index/v1.3.0.json",
+  "historical14Inventory": "release/history-index/v1.4.0.json",
+  "standaloneBrowserReport": "release/evidence/v130.2.0-offline-runtime.json",
+  "standaloneSourceInventory": "release/evidence/v130.2.0-standalone-source.json",
+  "tagVerification": "npm run verify:tags -- <receiz> <receiz_offline_verifier>",
+  "standaloneImportCommit": "c7736fe3ca74f70b13f12c4ad02592e6a5048b93",
+  "historical15Inventory": "release/history-index/v1.5.0.json",
+  "sdkGuideSources": "release/evidence/sdk1302-guide-sources.json"
+}

@@ -1,6 +1,6 @@
 {
   "name": "receiz-reality-grade-infrastructure",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "private": true,
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",
@@ -12,7 +12,7 @@
     "verify:sources": "node tools/verify-product-sources.mjs"
   },
   "dependencies": {
-    "@receiz/sdk": "130.2.0"
+    "@receiz/sdk": "131.0.0"
   },
   "overrides": {
     "underscore": "1.13.8"

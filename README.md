@@ -2,11 +2,11 @@
 
 **The Original outlives the app. Now the application outlives its host.**
 
-Two people meet beyond internet coverage. One carries a public Ledger Original. They pair their devices over Wi-Fi, compare the same code and approve the exchange. The first person leaves. The second reopens the verified history, creates a KaiSigil offline and passes the Original to the next person.
+You reopen a project after years of changes. The connection dropped before the last reply. Your device opens the signed Original and the history it holds. A matching receipt lets it skip the completed export. A missing attachment stays visible. The application finds the selected change while older records load in the background.
 
-**The receiver becomes the next sender.**
+**A retry keeps one follow. A recovered agent checks its previous attempt before doing more work.**
 
-[Follow the handoff](release/RELEASE-NOTES.md) · [Build it](release/BUILDING.md) · [Inspect the 13 source records](release/evidence/receiz-v130.2.0-source.json) · [Academy](https://docs.receiz.com/releases/v130.2.0)
+[Inspect recovery](release/RELEASE-NOTES.md) · [Build it](release/BUILDING.md) · [Inspect the 8 source records](release/evidence/receiz-v131.0.0-source.json) · [Academy](https://docs.receiz.com/releases/v131.0.0)
 
 ## What stays with the holder
 
@@ -21,7 +21,7 @@ A public Ledger Original supplies the starting coordinate for local Kai. The rea
 
 ## Inspect the engineering
 
-Disclosure **v1.6.0** covers **Receiz v130.2.0**. The [handoff exercise](release/receiz/v130.2.0/v130.2.0-conformance.md) uses three browser profiles and two Crystal processes. The [standalone browser checks](release/evidence/v130.2.0-offline-runtime.json) verify signed text, PNG and PDF files, reject an unsigned file and reopen the first Original in a fresh context. The [npm receipt](release/evidence/package-publication-v130.2.0.json) binds the public SDK, MCP Server and AI Skills archives to their saved builds.
+Disclosure **v1.7.0** covers **Receiz v131.0.0**. The [release book](release/receiz/v131.0.0/v131.0.0.md) records 2,999,671 correct completions and 329 missed starts on one Mac. The [standalone browser checks](release/evidence/v131.0.0-offline-runtime.json) verify signed text, PNG and PDF files, reject an unsigned file and reopen the first Original in a fresh context. The [npm receipt](release/evidence/package-publication-v131.0.0.json) records different archive hashes for the published builds. All 1,514 extracted files matched their local candidates and clean installs.
 
 The [source record](release/source.json) identifies the two product revisions. The [qualification record](release/qualification.json) locates the evidence. Follow [release readiness](RELEASE-READINESS.md) to check both product tags and the designated owner’s signature separately.
 
@@ -29,6 +29,6 @@ The [source record](release/source.json) identifies the two product revisions. T
 
 **Primitives → Relations → Invariants → Laws → Operations → Capabilities → Experiences**
 
-The [signed v1.5.0 disclosure](release/history/v1.5.0/README.md) retains all 1,490 files, including its [owner proof](release/history/v1.5.0/release/attestation.json) and earlier signed inventories. The constitutional registry retains its v127 identity and all 133 laws.
+The [signed v1.6.0 disclosure](release/history/v1.6.0/README.md) retains all 3,002 files, including its [owner proof](release/history/v1.6.0/release/attestation.json) and earlier signed inventories. The constitutional registry retains its v127 identity and all 133 laws.
 
 [Public scope](release/README.md) · [License](LICENSE) · [Security reporting](disclosure/SECURITY.md)

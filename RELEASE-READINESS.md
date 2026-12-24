@@ -1,13 +1,13 @@
-# Verify disclosure v1.6.0 for Receiz v130.2.0
+# Verify disclosure v1.7.0 for Receiz v131.0.0
 
 The [source record](release/source.json) pins the two product revisions. The same Receiz revision supplies all four standalone applications and the complete release book. The disclosure keeps its own version number.
 
 | Repository | Required product tag | Exact commit |
 | --- | --- | --- |
-| Receiz | `v130.2.0` | `c7736fe3ca74f70b13f12c4ad02592e6a5048b93` |
-| Offline Verifier | `v130.2.0` | `b3aee408d107b98bbc62bdbef9d6c0fae652b6d1` |
+| Receiz | `v131.0.0` | `aca579ade6c6e5e69ffb74a952284625d99300cb` |
+| Offline Verifier | `v131.0.0` | `c3e7093c2df47bf89dcedd1200bbd95579500cc3` |
 
-These coordinates identify the expected tags. The [npm publication receipt](release/evidence/package-publication-v130.2.0.json) establishes package delivery only. Check the Git references independently.
+These coordinates identify the expected tags. The [npm publication receipt](release/evidence/package-publication-v131.0.0.json) establishes package delivery only. Check the Git references independently.
 
 ## 1. Reproduce the local evidence
 
@@ -20,7 +20,7 @@ npm run conformance:sdk
 npm run verify:sources -- /path/to/receiz /path/to/receiz_offline_verifier
 ```
 
-The [source check](tools/verify-product-sources.mjs) reads the two pinned Git trees directly. It compares the [13 records](release/evidence/receiz-v130.2.0-source.json), all application copies, five assets and the captured browser receipt. It runs before either tag exists. The [SDK checks](release/evidence/sdk-conformance-v130.2.0.json) record 15 passes with zero network and database calls. The [browser checks](release/evidence/v130.2.0-offline-runtime.json) cover cold file verification. The [device handoff](release/receiz/v130.2.0/v130.2.0-conformance.md) has a separate test scope.
+The [source check](tools/verify-product-sources.mjs) reads the two pinned Git trees directly. It compares the [8 records](release/evidence/receiz-v131.0.0-source.json), all application copies, five assets and the captured browser receipt. It runs before either tag exists. The [SDK checks](release/evidence/sdk-conformance-v131.0.0.json) record 15 passes with zero network and database calls. The [browser checks](release/evidence/v131.0.0-offline-runtime.json) cover cold file verification. The [workload measurements](release/receiz/v131.0.0/v131.0.0.md) describe separate local experiments.
 
 ## 2. Verify both product releases before signing
 
@@ -30,7 +30,7 @@ Check each product release at its final revision. Publish the product tags on th
 npm run verify:tags -- /path/to/receiz /path/to/receiz_offline_verifier
 ```
 
-The check resolves both tags, validates their commits and trees, and compares all 13 tagged release-family files and the standalone distribution. An absent or mismatched tag stops qualification. A release description alone supplies no Git reference.
+The check resolves both tags, validates their commits and trees, and compares all 8 tagged release-family files and the standalone distribution. An absent or mismatched tag stops qualification. A release description alone supplies no Git reference.
 
 ## 3. Seal and verify the disclosure
 
@@ -40,6 +40,6 @@ The designated owner signs the clean, committed disclosure candidate through the
 npm run verify:release
 ```
 
-Verify the signed inventory again from that commit. Publish disclosure tag `v1.6.0` at the signed commit. An absent current signature leaves a candidate. The [v1.5.0 owner proof](release/history/v1.5.0/release/attestation.json) covers its own 1,489 files. Its preserved archive includes the signature as file 1,490.
+Verify the signed inventory again from that commit. Publish disclosure tag `v1.7.0` at the signed commit. An absent current signature leaves a candidate. The [v1.6.0 owner proof](release/history/v1.6.0/release/attestation.json) covers its own 3,001 files. Its preserved archive includes the signature as file 3,002.
 
 The application’s own release freeze, build, approval, attestation, deployment and live smoke results each require separate evidence.

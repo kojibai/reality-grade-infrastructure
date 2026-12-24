@@ -3,10 +3,10 @@
 Install the published SDK for a custom application. Add the matching MCP Server and AI Skills when the application exposes the same operations to agents.
 
 ```sh
-pnpm add @receiz/sdk@130.2.0 @receiz/mcp-server@130.2.0 @receiz/ai-skills@130.2.0
+pnpm add --save-exact @receiz/sdk@131.0.0 @receiz/mcp-server@131.0.0 @receiz/ai-skills@131.0.0
 ```
 
-Use the [offline sealing guide](guides/offline-sealing.md) for the concrete imports, file types and verification calls. The [package receipt](evidence/package-publication-v130.2.0.json) identifies the SDK, MCP Server and AI Skills archives by digest.
+Use the [offline sealing guide](guides/offline-sealing.md) for the concrete imports, file types and verification calls. The [package receipt](evidence/package-publication-v131.0.0.json) identifies the SDK, MCP Server and AI Skills archives by digest.
 
 ## Start on two devices
 
@@ -44,6 +44,6 @@ For standalone MCP, set `RECEIZ_KAI_LEDGER_ORIGINAL` to the absolute file path o
 4. Claim the submission once across competing tabs. Sign at the recovered pulse. Offer the signed bytes for download and reopen those same bytes offline.
 5. Hand the Original to a second reader and verify it. Keep the signed copy before removing any retained result.
 
-A draft stays in its original browser profile. A saved Original travels independently. The [migration guide](receiz/v130.2.0/v130.2.0-migration.md) preserves existing files and proof histories.
+A draft stays in its original browser profile. A saved Original travels independently. The [migration guide](receiz/v131.0.0/v131.0.0-migration.md) preserves existing files and proof histories.
 
-[Inspect the source inventory](evidence/receiz-v130.2.0-source.json) · [Reproduce the local checks](../RELEASE-READINESS.md)
+[Inspect the source inventory](evidence/receiz-v131.0.0-source.json) · [Reproduce the local checks](../RELEASE-READINESS.md)

@@ -1,0 +1,64 @@
+{
+  "schema": "receiz.release_package_publication_evidence.v1",
+  "releaseVersion": "130.2.0",
+  "observedAt": "2026-12-20T20:29:18.132Z",
+  "publicationActor": "Repository owner",
+  "registry": "https://registry.npmjs.org",
+  "method": "Verified each saved build against npm SHA-512 integrity, SHA-1, file count and publication metadata. All three public downloads matched their saved archives byte for byte.",
+  "packages": [
+    {
+      "name": "@receiz/ai-skills",
+      "version": "130.2.0",
+      "publishedAt": "2026-12-20T20:24:00.941Z",
+      "tarball": "https://registry.npmjs.org/@receiz/ai-skills/-/ai-skills-130.2.0.tgz",
+      "integrity": "sha512-tpArU1xjJfGUTMwdo7JKJ45RQIgMCI2vPENTrUDmm+fD/6XKiVRjXxbGjNW+j9l8UAMpyiLKeMElXc8lBOtTpA==",
+      "shasum": "37e3ab752d0507805b98329a655051707f99d954",
+      "sha256": "832890325228b71ba346620181103431f273069eda27c57967043d1367f42688",
+      "archiveBytes": 1448831,
+      "unpackedSize": 14140392,
+      "fileCount": 343,
+      "candidateBytesMatch": true,
+      "registryIntegrityMatchesCandidate": true,
+      "downloadStatus": 200
+    },
+    {
+      "name": "@receiz/sdk",
+      "version": "130.2.0",
+      "publishedAt": "2026-12-20T20:25:05.154Z",
+      "tarball": "https://registry.npmjs.org/@receiz/sdk/-/sdk-130.2.0.tgz",
+      "integrity": "sha512-DBDOj9iQce2qabqEaIWTS+rw2lNj9WacQDAwpHtA8fy0ouKXUCRdTGHop7UhEcR+gMJAt4ofxwdq2EEjMzzu9g==",
+      "shasum": "8a4a59a055940fad055724fb4a39297c460944d3",
+      "sha256": "8224f0a0d2c13d5299b343caa62789b0e49f8163efb8b02cc17a917582873550",
+      "archiveBytes": 2637492,
+      "unpackedSize": 18765311,
+      "fileCount": 944,
+      "dependencies": {
+        "@receiz/ai-skills": "130.2.0"
+      },
+      "candidateBytesMatch": true,
+      "registryIntegrityMatchesCandidate": true,
+      "downloadStatus": 200
+    },
+    {
+      "name": "@receiz/mcp-server",
+      "version": "130.2.0",
+      "publishedAt": "2026-12-20T20:21:35.492Z",
+      "tarball": "https://registry.npmjs.org/@receiz/mcp-server/-/mcp-server-130.2.0.tgz",
+      "integrity": "sha512-EFFH+SXGOGjVtZDKK1Tl+OqlBonkq03/Xe5fbW0A1jJEp8xrlALnL9QWITF3Ybn7HcTn9C+fYVmBEgdXlKac4g==",
+      "shasum": "bb628c8412ed574d38ee633a2f8deb711a49cecb",
+      "sha256": "d5a2b4662ffcbdb5234cd99208699f93f762b8bf5cfe80a8585c2ac9cb970ae3",
+      "archiveBytes": 923499,
+      "unpackedSize": 8111026,
+      "fileCount": 224,
+      "dependencies": {
+        "@receiz/sdk": "130.2.0",
+        "@receiz/ai-skills": "130.2.0"
+      },
+      "candidateBytesMatch": true,
+      "registryIntegrityMatchesCandidate": true,
+      "downloadStatus": 200
+    }
+  ],
+  "scope": "Public npm package bytes only. Application qualification, deployment, provider cutover, attestation and tag are separate.",
+  "candidateRecord": "docs/releases/v130.2.0-package-candidates.json"
+}

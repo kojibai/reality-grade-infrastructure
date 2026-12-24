@@ -41,21 +41,22 @@ export function compareProductBytes(app, standalone) {
   const atApp = path => git(app, 'show', source.receizSource.commit + ':' + path);
   const atVerifier = path => git(standalone, 'show', source.productHistory.commit + ':' + path);
   assert.deepEqual(atVerifier('source-alignment.json'), read(q.standaloneSourceInventory));
-  assert.deepEqual(atVerifier('releases/evidence/v130.2.0-offline-runtime.json'), read(q.standaloneBrowserReport));
+  assert.deepEqual(atVerifier('releases/evidence/v131.0.0-offline-runtime.json'), read(q.standaloneBrowserReport));
+  assert.deepEqual(atVerifier('releases/evidence/v131.0.0-npm.json'), read(q.packagePublication));
   const paths = git(app, 'ls-tree', '-r', '--name-only', '-z', source.receizSource.commit, '--', 'docs/releases')
-    .toString().split('\0').filter(name => /^docs\/releases\/v130\.2\.0[./-]/.test(name)).sort();
+    .toString().split('\0').filter(name => /^docs\/releases\/v131\.0\.0[./-]/.test(name)).sort();
   assert.deepEqual(paths, book.files.map(f => f.source));
   for (const f of book.files) {
     const bytes = read(f.path);
     assert.deepEqual(atApp(f.source), bytes, f.source);
     assert.deepEqual(atVerifier(f.source), bytes, f.source);
     assert.deepEqual(atVerifier(f.source.replace(/^docs\//,'')), bytes, f.source);
-    assert.deepEqual(atVerifier('source-inputs/v130.2.0/' + f.source), bytes, f.source);
+    assert.deepEqual(atVerifier('source-inputs/v131.0.0/' + f.source), bytes, f.source);
   }
   for (const file of alignment.files) {
     const upstream = atApp(file.source);
     assert.equal(digest(upstream), file.sourceSha256);
-    assert.deepEqual(atVerifier('source-inputs/v130.2.0/' + file.source), upstream);
+    assert.deepEqual(atVerifier('source-inputs/v131.0.0/' + file.source), upstream);
     for (const destination of file.destinations) {
       const copy = atVerifier(destination);
       assert.equal(digest(copy), file.sha256, destination);
@@ -66,7 +67,7 @@ export function compareProductBytes(app, standalone) {
     const bytes = atApp(asset.source);
     assert.equal(digest(bytes), asset.sha256);
     assert.deepEqual(atVerifier(asset.destination), bytes);
-    assert.deepEqual(atVerifier('source-inputs/v130.2.0/' + asset.source), bytes);
+    assert.deepEqual(atVerifier('source-inputs/v131.0.0/' + asset.source), bytes);
   }
 }
 
@@ -77,5 +78,5 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   verifyTag(app, source.receizSource);
   verifyTag(standalone, source.productHistory);
   compareProductBytes(app, standalone);
-  console.log('Verified both local v130.2.0 tags, trees, source records, applications and browser receipt.');
+  console.log('Verified both local v131.0.0 tags, trees, source records, applications and browser receipt.');
 }

@@ -1,0 +1,25 @@
+{
+  "sdkVersion": "130.1.0",
+  "sdkArchiveSha256": "439cbbcefa0a7d4fceaec9adf79a2d8f72f0c1d55791a25f092a6eca5b24d263",
+  "selection": "same existing public guide filenames only; exact published package bytes",
+  "files": [
+    {
+      "destination": "release/guides/historical-http.md",
+      "publishedSource": "package/docs/historical-http.md",
+      "bytes": 2984,
+      "sha256": "44251b65b34aa479cfe9e13ac6c9eaf418adef2db46f9835d55eb4d0ba4ec467"
+    },
+    {
+      "destination": "release/guides/local-subject-runtime.md",
+      "publishedSource": "package/docs/local-subject-runtime.md",
+      "bytes": 8203,
+      "sha256": "2a8c35dcd6957f790b60d9996195ff9b0d17797edfcf6e153fdb29164edace7f"
+    },
+    {
+      "destination": "release/guides/offline-sealing.md",
+      "publishedSource": "package/docs/offline-sealing.md",
+      "bytes": 8907,
+      "sha256": "eb56946c2eafb70e476161f1843dacd44618f9e4666b31634a7d476e7bce5e87"
+    }
+  ]
+}
