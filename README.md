@@ -1,12 +1,14 @@
 # Receiz · Reality-Grade Infrastructure
 
-**The Original outlives the app. Now the application outlives its host.**
+## The Memory of Civilization
 
-You reopen a project after years of changes. The connection dropped before the last reply. Your device opens the signed Original and the history it holds. A matching receipt lets it skip the completed export. A missing attachment stays visible. The application finds the selected change while older records load in the background.
+**Platforms change. Humanity keeps its memory.**
 
-**A retry keeps one follow. A recovered agent checks its previous attempt before doing more work.**
+A photographer sells her first picture. The store closes. Years later, the buyer can hand the signed Original to a new custodian. The custodian can check its carried history offline, using the file and trusted verification material. The photographer can keep working in a different application.
 
-[Inspect recovery](release/RELEASE-NOTES.md) · [Build it](release/BUILDING.md) · [Inspect the 8 source records](release/evidence/receiz-v131.0.0-source.json) · [Academy](https://docs.receiz.com/releases/v131.0.0)
+**The institution that kept the record no longer has to outlive the record.**
+
+[Read the findings](release/RELEASE-NOTES.md) · [Build it](release/BUILDING.md) · [Inspect the 13 source records](release/evidence/receiz-v132.0.0-source.json) · [Academy](https://docs.receiz.com/releases/v132.0.0)
 
 ## What stays with the holder
 
@@ -21,7 +23,9 @@ A public Ledger Original supplies the starting coordinate for local Kai. The rea
 
 ## Inspect the engineering
 
-Disclosure **v1.7.0** covers **Receiz v131.0.0**. The [release book](release/receiz/v131.0.0/v131.0.0.md) records 2,999,671 correct completions and 329 missed starts on one Mac. The [standalone browser checks](release/evidence/v131.0.0-offline-runtime.json) verify signed text, PNG and PDF files, reject an unsigned file and reopen the first Original in a fresh context. The [npm receipt](release/evidence/package-publication-v131.0.0.json) records different archive hashes for the published builds. All 1,514 extracted files matched their local candidates and clean installs.
+Disclosure **v1.8.0** covers **Receiz v132.0.0**. The [release book](release/receiz/v132.0.0/v132.0.0.md) distinguishes two experiments. One reopened a sealed Original at position 1,000,000,001 in a sparse index. The other verified all 100,001 records of a signed statement and rejected a changed history. Neither measures a billion populated records.
+
+The [browser checks](release/evidence/v132.0.0-offline-runtime.json) cover signed text, a PNG receipt, a sealed PDF, unsigned text and a fresh reopen. The [npm receipt](release/evidence/package-publication-v132.0.0.json) shows that all three public archives matched the qualified packages byte for byte. A clean installation matched all 1,566 files.
 
 The [source record](release/source.json) identifies the two product revisions. The [qualification record](release/qualification.json) locates the evidence. Follow [release readiness](RELEASE-READINESS.md) to check both product tags and the designated owner’s signature separately.
 
@@ -29,6 +33,6 @@ The [source record](release/source.json) identifies the two product revisions. T
 
 **Primitives → Relations → Invariants → Laws → Operations → Capabilities → Experiences**
 
-The [signed v1.6.0 disclosure](release/history/v1.6.0/README.md) retains all 3,002 files, including its [owner proof](release/history/v1.6.0/release/attestation.json) and earlier signed inventories. The constitutional registry retains its v127 identity and all 133 laws.
+The [signed v1.7.0 disclosure](release/history/v1.7.0/README.md) retains all 6,022 files, including its [owner proof](release/history/v1.7.0/release/attestation.json) and earlier signed inventories. The constitutional registry retains its v127 identity and all 133 laws.
 
 [Public scope](release/README.md) · [License](LICENSE) · [Security reporting](disclosure/SECURITY.md)

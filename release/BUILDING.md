@@ -3,10 +3,19 @@
 Install the published SDK for a custom application. Add the matching MCP Server and AI Skills when the application exposes the same operations to agents.
 
 ```sh
-pnpm add --save-exact @receiz/sdk@131.0.0 @receiz/mcp-server@131.0.0 @receiz/ai-skills@131.0.0
+pnpm add --save-exact @receiz/sdk@132.0.0 @receiz/mcp-server@132.0.0 @receiz/ai-skills@132.0.0
 ```
 
-Use the [offline sealing guide](guides/offline-sealing.md) for the concrete imports, file types and verification calls. The [package receipt](evidence/package-publication-v131.0.0.json) identifies the SDK, MCP Server and AI Skills archives by digest.
+Use the [offline sealing guide](guides/offline-sealing.md) for the concrete imports, file types and verification calls. The [package receipt](evidence/package-publication-v132.0.0.json) identifies the SDK, MCP Server and AI Skills archives by digest.
+
+## Keep a lifetime of work usable
+
+1. Admit an unfamiliar file with the SDK verifier. Retain its complete sealed bytes and verified continuity under the existing custody policy.
+2. Reuse `verifiedPayload.blob` for repeated previews. Use `receiz.artifacts.downloadPayload(opened)` to save the application file. Use `receiz.artifacts.download(opened.sealedArtifact)` when a recipient needs the complete proof.
+3. Read the needed history window. Verify a new descendant before extending the retained history. An incomplete window cannot establish the newest record. Keep the stronger held record if the host is unavailable or older.
+4. Use `receiz.kai.observe()` to inspect readiness without issuing a tick. Signing still requires the original authority.
+
+[Read the measured results and integration boundaries](receiz/v132.0.0/v132.0.0.md).
 
 ## Start on two devices
 
@@ -44,6 +53,6 @@ For standalone MCP, set `RECEIZ_KAI_LEDGER_ORIGINAL` to the absolute file path o
 4. Claim the submission once across competing tabs. Sign at the recovered pulse. Offer the signed bytes for download and reopen those same bytes offline.
 5. Hand the Original to a second reader and verify it. Keep the signed copy before removing any retained result.
 
-A draft stays in its original browser profile. A saved Original travels independently. The [migration guide](receiz/v131.0.0/v131.0.0-migration.md) preserves existing files and proof histories.
+A draft stays in its original browser profile. A saved Original travels independently. The [migration guide](receiz/v132.0.0/v132.0.0-migration.md) preserves existing files and proof histories.
 
-[Inspect the source inventory](evidence/receiz-v131.0.0-source.json) · [Reproduce the local checks](../RELEASE-READINESS.md)
+[Inspect the source inventory](evidence/receiz-v132.0.0-source.json) · [Reproduce the local checks](../RELEASE-READINESS.md)

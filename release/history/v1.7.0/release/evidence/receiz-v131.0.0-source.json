@@ -1,0 +1,58 @@
+{
+  "schema": "receiz.disclosure.release-source-inventory.v1",
+  "repository": "https://github.com/kojibai/receiz",
+  "tag": "v131.0.0",
+  "sourceCommit": "aca579ade6c6e5e69ffb74a952284625d99300cb",
+  "sourceTree": "0a6670026452130cba34ba876e64b8acb1f66328",
+  "sourceBookSha256": "8f04b5a2888c189e7fa5f5e521a639b88902aaa09255c5f6e10ddee0ee65bee7",
+  "files": [
+    {
+      "source": "docs/releases/v131.0.0-checklist.md",
+      "path": "release/receiz/v131.0.0/v131.0.0-checklist.md",
+      "bytes": 1608,
+      "sha256": "ca7cd3a9635134866e30ae276169f659b06ac9ca0e2aafb535e7276b222f1525"
+    },
+    {
+      "source": "docs/releases/v131.0.0-commit-history.md",
+      "path": "release/receiz/v131.0.0/v131.0.0-commit-history.md",
+      "bytes": 463,
+      "sha256": "7d745aa375bc09771ae77c62816c4e887786b64c912fe1e48194a0fdfc89908e"
+    },
+    {
+      "source": "docs/releases/v131.0.0-migration.md",
+      "path": "release/receiz/v131.0.0/v131.0.0-migration.md",
+      "bytes": 3789,
+      "sha256": "87a77aad90812b7da7ab8773d835dc90cdd752c2855de3a8bcfc1d25543d91b2"
+    },
+    {
+      "source": "docs/releases/v131.0.0-process.md",
+      "path": "release/receiz/v131.0.0/v131.0.0-process.md",
+      "bytes": 929,
+      "sha256": "3ce6fd93b5f2dc4df9918b2537101828a5c9cddf3b9dcb6c75a2fac1573c7d3f"
+    },
+    {
+      "source": "docs/releases/v131.0.0-product-truth.md",
+      "path": "release/receiz/v131.0.0/v131.0.0-product-truth.md",
+      "bytes": 1318,
+      "sha256": "ccda89546d71b19b2304125b5cb8e01384aad20e3d2073e2c8c109c09ad5a986"
+    },
+    {
+      "source": "docs/releases/v131.0.0-registry-binding.json",
+      "path": "release/receiz/v131.0.0/v131.0.0-registry-binding.json",
+      "bytes": 430,
+      "sha256": "64ce2671f72f4dd2e2910023d1ef3f68cd57c38bf81db972a92f67e2146ee587"
+    },
+    {
+      "source": "docs/releases/v131.0.0-regression-lessons.md",
+      "path": "release/receiz/v131.0.0/v131.0.0-regression-lessons.md",
+      "bytes": 1180,
+      "sha256": "211758c65a85942d0168b15087abe30df0488e1f6493d074aeda136442dc4e86"
+    },
+    {
+      "source": "docs/releases/v131.0.0.md",
+      "path": "release/receiz/v131.0.0/v131.0.0.md",
+      "bytes": 5313,
+      "sha256": "183eeb263ede9b45cc3cc03342d94bf587d4522cc1fd758096818f4214f85d1c"
+    }
+  ]
+}

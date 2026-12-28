@@ -1,0 +1,88 @@
+{
+  "schema": "receiz.disclosure.release-source-inventory.v1",
+  "repository": "https://github.com/kojibai/receiz",
+  "tag": "v130.0.0",
+  "sourceCommit": "7621ae640d67770e8616e23145d3217f79f13b65",
+  "sourceTree": "f6654099f05d79afae34aebe426829d9422f1740",
+  "sourceBookSha256": "fcc16e8ad8819248703256ac89db1795204c4692c17d84fcabe6d0442508be65",
+  "files": [
+    {
+      "source": "docs/releases/v130.0.0-checklist.md",
+      "path": "release/receiz/v130.0.0/v130.0.0-checklist.md",
+      "bytes": 5315,
+      "sha256": "82e657577d2166b36cf37e790f45411050255da79cda553e8367f1045475b830"
+    },
+    {
+      "source": "docs/releases/v130.0.0-commit-history.md",
+      "path": "release/receiz/v130.0.0/v130.0.0-commit-history.md",
+      "bytes": 137389,
+      "sha256": "bf0656d01a91b20fcc251876b538186d229b436c15cf6976733ac3dea024f426"
+    },
+    {
+      "source": "docs/releases/v130.0.0-compatibility.md",
+      "path": "release/receiz/v130.0.0/v130.0.0-compatibility.md",
+      "bytes": 1220,
+      "sha256": "baf28d52020da7b16ebe59825b5ae691e12309c7e4f642feba50964b095c3052"
+    },
+    {
+      "source": "docs/releases/v130.0.0-conformance.md",
+      "path": "release/receiz/v130.0.0/v130.0.0-conformance.md",
+      "bytes": 1344,
+      "sha256": "9f8a12e429fe1de25c02192736633fd02a9a128fb6d554629edc4ab833d56927"
+    },
+    {
+      "source": "docs/releases/v130.0.0-governance.md",
+      "path": "release/receiz/v130.0.0/v130.0.0-governance.md",
+      "bytes": 805,
+      "sha256": "e989924822951abb8778b3c729b43d6891f34b03c6d03f20f1ebd2cf63f86582"
+    },
+    {
+      "source": "docs/releases/v130.0.0-migration.md",
+      "path": "release/receiz/v130.0.0/v130.0.0-migration.md",
+      "bytes": 1123,
+      "sha256": "6c705192b435c0a304c830d6c2ea84aa42fc14dad7d4863d61f20b90166d4a35"
+    },
+    {
+      "source": "docs/releases/v130.0.0-package-candidates.json",
+      "path": "release/receiz/v130.0.0/v130.0.0-package-candidates.json",
+      "bytes": 1251,
+      "sha256": "82fa9fd3fbf4dde68bc87e1c3ab1ac73705d80aaf7eaa135b2df9a50d271fc82"
+    },
+    {
+      "source": "docs/releases/v130.0.0-package-publication-evidence.json",
+      "path": "release/receiz/v130.0.0/v130.0.0-package-publication-evidence.json",
+      "bytes": 2701,
+      "sha256": "5627ee1d52cc6846456ecba7e9707217321fd8349ddfafcd35847a8070d815ae"
+    },
+    {
+      "source": "docs/releases/v130.0.0-process.md",
+      "path": "release/receiz/v130.0.0/v130.0.0-process.md",
+      "bytes": 2509,
+      "sha256": "bfbf5716b095b17b79b3d2786a647825c6bdfafef7e6ce0b2387d668065aa795"
+    },
+    {
+      "source": "docs/releases/v130.0.0-product-truth.md",
+      "path": "release/receiz/v130.0.0/v130.0.0-product-truth.md",
+      "bytes": 4506,
+      "sha256": "7470337e73660c10c6715f291729c9be551b483b6c288072225a050fa69f0a67"
+    },
+    {
+      "source": "docs/releases/v130.0.0-registry-binding.json",
+      "path": "release/receiz/v130.0.0/v130.0.0-registry-binding.json",
+      "bytes": 430,
+      "sha256": "42530e89c329b369121fdc780b82d0475e13fc78cb85a5432d8ae994d3cec11b"
+    },
+    {
+      "source": "docs/releases/v130.0.0-regression-lessons.md",
+      "path": "release/receiz/v130.0.0/v130.0.0-regression-lessons.md",
+      "bytes": 2469,
+      "sha256": "17bc382338f4cbd65752bd8d6dd73554fa3fffd9d182d2d667199958fa074101"
+    },
+    {
+      "source": "docs/releases/v130.0.0.md",
+      "path": "release/receiz/v130.0.0/v130.0.0.md",
+      "bytes": 15124,
+      "sha256": "ffebaf4f5841d7b0c666025f4d4c9141aff4ee60757c3e860b75eff0f43952c9"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "qualification": "local candidate only",
+  "packages": {
+    "@receiz/sdk": {
+      "version": "132.0.0",
+      "file": "receiz-sdk-132.0.0.tgz",
+      "members": 972,
+      "receizDependencies": {
+        "@receiz/ai-skills": "132.0.0"
+      },
+      "bytes": 2698159,
+      "sha256": "92daf7b27bb9600ac5b9e047ff4f51918d78ac33da73a64f19e0118fe2f07f34",
+      "integrity": "sha512-B1/axbdmLGaFTpaXYmwDcMKCFvcCRoAfghHHekRszYIbWmfhnk4m9lohkjU2CErt3RJz9PHGkzOCcg3Hg3/k3g=="
+    },
+    "@receiz/mcp-server": {
+      "version": "132.0.0",
+      "file": "receiz-mcp-server-132.0.0.tgz",
+      "members": 237,
+      "receizDependencies": {
+        "@receiz/ai-skills": "132.0.0",
+        "@receiz/sdk": "132.0.0"
+      },
+      "bytes": 956657,
+      "sha256": "ab18a325a4c9e84a9df7eaf79f7977eff146c84b5e8584f777054d463f5e5b3d",
+      "integrity": "sha512-kmAh6QB1lollrq0Tjnc+uQXxUIvOu1ZgG1lcADrFHDn+/InvfmeJJBc9+bM4Cejq7KuJ8pkWsWAN3wsjYOL1Vw=="
+    },
+    "@receiz/ai-skills": {
+      "version": "132.0.0",
+      "file": "receiz-ai-skills-132.0.0.tgz",
+      "members": 357,
+      "receizDependencies": {},
+      "bytes": 1478686,
+      "sha256": "53ab74acb1138d6b3c13184ef5098809a4f081a63b51062811294ec8b17b657a",
+      "integrity": "sha512-2xGjJnAZJ1pRlqBXf8u+Fw6mLTLxIBqnbvFs1ZMD+Ip6cXnbnFtMo8QRr2atsakEOPZXmClyeOjVUcyFOu58Yw=="
+    }
+  }
+}

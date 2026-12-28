@@ -1,0 +1,236 @@
+{
+  "schema": "receiz.standalone-source-alignment.v2",
+  "release": "132.0.0",
+  "upstreamCommit": "59b0732232814dad1054c98a5d51a97275f37d64",
+  "upstreamState": "clean",
+  "sourceDate": "2026-12-28",
+  "allowDistributionLabels": false,
+  "files": [
+    {
+      "source": "public/offline-verifier.html",
+      "destinations": [
+        "apps/offline-verifier.html",
+        "site/offline-verifier.html",
+        "site/index.html"
+      ],
+      "sourceSha256": "32aa4e576f76439bdc8e063971829101be11a93cfbfb30657042d88b9b3218b1",
+      "sha256": "32aa4e576f76439bdc8e063971829101be11a93cfbfb30657042d88b9b3218b1",
+      "bytes": 2179016,
+      "adjustments": [],
+      "releaseLabelPending": false
+    },
+    {
+      "source": "public/offline-record-seal.html",
+      "destinations": [
+        "apps/offline-record-seal.html",
+        "site/offline-record-seal.html"
+      ],
+      "sourceSha256": "eaf60e13428d40a69f18d6f239230694a5bb4a11a953833fc353ce3f1fa49264",
+      "sha256": "eaf60e13428d40a69f18d6f239230694a5bb4a11a953833fc353ce3f1fa49264",
+      "bytes": 2628802,
+      "adjustments": [],
+      "releaseLabelPending": false
+    },
+    {
+      "source": "public/offline-sports-card-verifier.html",
+      "destinations": [
+        "apps/offline-sports-card-verifier.html",
+        "site/offline-sports-card-verifier.html"
+      ],
+      "sourceSha256": "eb4f1683cbfbe05727f7fd15387be719c222c0e896178b6067337a55c0a9cd56",
+      "sha256": "eb4f1683cbfbe05727f7fd15387be719c222c0e896178b6067337a55c0a9cd56",
+      "bytes": 939913,
+      "adjustments": [],
+      "releaseLabelPending": false
+    },
+    {
+      "source": "public/offline-settlement.html",
+      "destinations": [
+        "apps/offline-settlement.html",
+        "site/offline-settlement.html"
+      ],
+      "sourceSha256": "8c48e0bd16d258246c9e8b04f2eed4f09b1e13ab996994371443fb3f3d74a056",
+      "sha256": "8c48e0bd16d258246c9e8b04f2eed4f09b1e13ab996994371443fb3f3d74a056",
+      "bytes": 53929,
+      "adjustments": [],
+      "releaseLabelPending": false
+    }
+  ],
+  "releaseRecords": [
+    {
+      "source": "docs/releases/v132.0.0-checklist.md",
+      "sourceSha256": "706d6673cdfeeaf6ed54a601dcef08007ba915c45b1e2cee3c61daa992d04083",
+      "sha256": "706d6673cdfeeaf6ed54a601dcef08007ba915c45b1e2cee3c61daa992d04083",
+      "bytes": 1837,
+      "destinations": [
+        "docs/releases/v132.0.0-checklist.md",
+        "releases/v132.0.0-checklist.md"
+      ]
+    },
+    {
+      "source": "docs/releases/v132.0.0-commit-history.md",
+      "sourceSha256": "b738b85edc0cadcb6a511ce52cb6807501adfb5776990e835cc0b9da351f4fdd",
+      "sha256": "b738b85edc0cadcb6a511ce52cb6807501adfb5776990e835cc0b9da351f4fdd",
+      "bytes": 6625,
+      "destinations": [
+        "docs/releases/v132.0.0-commit-history.md",
+        "releases/v132.0.0-commit-history.md"
+      ]
+    },
+    {
+      "source": "docs/releases/v132.0.0-compatibility.md",
+      "sourceSha256": "0d4b4be1c1e26ca4fd0822c65bdf29097490fe927a325561bcf8e8d30acef404",
+      "sha256": "0d4b4be1c1e26ca4fd0822c65bdf29097490fe927a325561bcf8e8d30acef404",
+      "bytes": 993,
+      "destinations": [
+        "docs/releases/v132.0.0-compatibility.md",
+        "releases/v132.0.0-compatibility.md"
+      ]
+    },
+    {
+      "source": "docs/releases/v132.0.0-conformance.md",
+      "sourceSha256": "758b4a338a93ca8e98d5d63f43a31649761fc102915c7a46cd93abe5ce76cd12",
+      "sha256": "758b4a338a93ca8e98d5d63f43a31649761fc102915c7a46cd93abe5ce76cd12",
+      "bytes": 1131,
+      "destinations": [
+        "docs/releases/v132.0.0-conformance.md",
+        "releases/v132.0.0-conformance.md"
+      ]
+    },
+    {
+      "source": "docs/releases/v132.0.0-governance.md",
+      "sourceSha256": "d7bc6de2f70ba37e24e060fd004007e220cb236d211dd4107307358c3f0f044e",
+      "sha256": "d7bc6de2f70ba37e24e060fd004007e220cb236d211dd4107307358c3f0f044e",
+      "bytes": 610,
+      "destinations": [
+        "docs/releases/v132.0.0-governance.md",
+        "releases/v132.0.0-governance.md"
+      ]
+    },
+    {
+      "source": "docs/releases/v132.0.0-migration.md",
+      "sourceSha256": "dd37cd0ce3e10a7ccc9a19c608800d673e7561956b12bad1b809307459bce631",
+      "sha256": "dd37cd0ce3e10a7ccc9a19c608800d673e7561956b12bad1b809307459bce631",
+      "bytes": 1877,
+      "destinations": [
+        "docs/releases/v132.0.0-migration.md",
+        "releases/v132.0.0-migration.md"
+      ]
+    },
+    {
+      "source": "docs/releases/v132.0.0-package-publication-evidence.json",
+      "sourceSha256": "aa865d78b645110ae0ad4a63bbbaf37edd0eb152936fdd3f95434e07bf19e3d0",
+      "sha256": "aa865d78b645110ae0ad4a63bbbaf37edd0eb152936fdd3f95434e07bf19e3d0",
+      "bytes": 2802,
+      "destinations": [
+        "docs/releases/v132.0.0-package-publication-evidence.json",
+        "releases/v132.0.0-package-publication-evidence.json"
+      ]
+    },
+    {
+      "source": "docs/releases/v132.0.0-process.md",
+      "sourceSha256": "0903b13ab24a8f31d41c28c5ff8dac0bdb57b032375808320a2f912c7231d072",
+      "sha256": "0903b13ab24a8f31d41c28c5ff8dac0bdb57b032375808320a2f912c7231d072",
+      "bytes": 1361,
+      "destinations": [
+        "docs/releases/v132.0.0-process.md",
+        "releases/v132.0.0-process.md"
+      ]
+    },
+    {
+      "source": "docs/releases/v132.0.0-product-truth.md",
+      "sourceSha256": "05c29645a0de6150a4bed9daf5ed188b4412b88fc6b91c12a98bceb1bf2cdd91",
+      "sha256": "05c29645a0de6150a4bed9daf5ed188b4412b88fc6b91c12a98bceb1bf2cdd91",
+      "bytes": 1083,
+      "destinations": [
+        "docs/releases/v132.0.0-product-truth.md",
+        "releases/v132.0.0-product-truth.md"
+      ]
+    },
+    {
+      "source": "docs/releases/v132.0.0-registry-binding.json",
+      "sourceSha256": "d52fe0c43dc568fcd862c964dc6d2d994cfc3eba8f1ee2067378984d3cad4624",
+      "sha256": "d52fe0c43dc568fcd862c964dc6d2d994cfc3eba8f1ee2067378984d3cad4624",
+      "bytes": 430,
+      "destinations": [
+        "docs/releases/v132.0.0-registry-binding.json",
+        "releases/v132.0.0-registry-binding.json"
+      ]
+    },
+    {
+      "source": "docs/releases/v132.0.0-regression-lessons.md",
+      "sourceSha256": "0d7c5671d2493cb4e53c8e7f5ee826357621f266006785d1499f82f02f9f37b5",
+      "sha256": "0d7c5671d2493cb4e53c8e7f5ee826357621f266006785d1499f82f02f9f37b5",
+      "bytes": 999,
+      "destinations": [
+        "docs/releases/v132.0.0-regression-lessons.md",
+        "releases/v132.0.0-regression-lessons.md"
+      ]
+    },
+    {
+      "source": "docs/releases/v132.0.0-sdk-conformance-report.json",
+      "sourceSha256": "1e24ac7a996358f2d16fdbc90cff9531f8c72d29c9359fddce13100728674635",
+      "sha256": "1e24ac7a996358f2d16fdbc90cff9531f8c72d29c9359fddce13100728674635",
+      "bytes": 5028,
+      "destinations": [
+        "docs/releases/v132.0.0-sdk-conformance-report.json",
+        "releases/v132.0.0-sdk-conformance-report.json"
+      ]
+    },
+    {
+      "source": "docs/releases/v132.0.0.md",
+      "sourceSha256": "65562412dae04572e57d95ce274fe867d0ab3fe592d3d89dd82fa75b510396e6",
+      "sha256": "65562412dae04572e57d95ce274fe867d0ab3fe592d3d89dd82fa75b510396e6",
+      "bytes": 12700,
+      "destinations": [
+        "docs/releases/v132.0.0.md",
+        "releases/v132.0.0.md"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "source": "public/offline-studio.webmanifest",
+      "destination": "site/offline-studio.webmanifest",
+      "sha256": "4ebd8e2d9f395d8883c4ba70d1821366e2d281926d33458c824c31b8abd1ef5f",
+      "bytes": 526
+    },
+    {
+      "source": "public/icon.png",
+      "destination": "site/icon.png",
+      "sha256": "5315a17b12b72b3e5e94d21bc598f293ecb163c30d3bd5190f5154f65b8076e2",
+      "bytes": 2019
+    },
+    {
+      "source": "public/apple-touch-icon.png",
+      "destination": "site/apple-touch-icon.png",
+      "sha256": "aec6e50c291f35e7bd978103f67e8f2c5b6d2a66874d03d9b3bbe4651a222649",
+      "bytes": 6268
+    },
+    {
+      "source": "public/receiz.svg",
+      "destination": "site/receiz.svg",
+      "sha256": "7d941189f013409cafa3b622552c626e7f089b18285f2ee4f7db068bafd114e0",
+      "bytes": 1026
+    },
+    {
+      "source": "public/powered-by-receiz.svg",
+      "destination": "site/powered-by-receiz.svg",
+      "sha256": "efa0937e580fba6d52a47e1a91d32f00b384e0c03a9bd2dfd5316ebf84f3407c",
+      "bytes": 776
+    }
+  ],
+  "sourceBookSha256": "3c9febdd9071e088c6b9fd07387e70d2a852b00a5fad6791b4decefceffe3b36",
+  "registry": {
+    "source": "docs/releases/v127.0.0-constitution-registry.json",
+    "digestSource": "docs/releases/v127.0.0-constitution-registry.digest",
+    "version": "127.0.0",
+    "digest": "8d0b5b839d02d9efbd4306cc99410595a183705c2670b76d2567eaaaade99065",
+    "sourceSha256": "f9f713c7a4d75ab4ffccc4551cdaeaa6e9268978222d7f8cbbc13e3683155c8a",
+    "digestFileSha256": "a8766e68d55394499fd7a92bb9b418c89730f375c84bc678757bdbd8a977db2e"
+  },
+  "previousAlignment": {
+    "path": "releases/evidence/source-alignments/v131.0.0/source-alignment.json",
+    "sha256": "eed975cde61e376f79b20f86a8502a5a67ce472740c6f1a673920181d03d1615"
+  }
+}

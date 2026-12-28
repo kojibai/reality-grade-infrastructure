@@ -1,0 +1,35 @@
+{
+  "source": "afd014b46f8334e70147b77aeb526c7ac519a536",
+  "artifacts": [
+    {
+      "file": "receiz-ai-skills-130.2.0.tgz",
+      "name": "@receiz/ai-skills",
+      "version": "130.2.0",
+      "files": 343,
+      "handbookFiles": 58,
+      "bytes": 1448831,
+      "sha256": "832890325228b71ba346620181103431f273069eda27c57967043d1367f42688",
+      "integrity": "sha512-tpArU1xjJfGUTMwdo7JKJ45RQIgMCI2vPENTrUDmm+fD/6XKiVRjXxbGjNW+j9l8UAMpyiLKeMElXc8lBOtTpA=="
+    },
+    {
+      "file": "receiz-sdk-130.2.0.tgz",
+      "name": "@receiz/sdk",
+      "version": "130.2.0",
+      "files": 944,
+      "handbookFiles": 58,
+      "bytes": 2637492,
+      "sha256": "8224f0a0d2c13d5299b343caa62789b0e49f8163efb8b02cc17a917582873550",
+      "integrity": "sha512-DBDOj9iQce2qabqEaIWTS+rw2lNj9WacQDAwpHtA8fy0ouKXUCRdTGHop7UhEcR+gMJAt4ofxwdq2EEjMzzu9g=="
+    },
+    {
+      "file": "receiz-mcp-server-130.2.0.tgz",
+      "name": "@receiz/mcp-server",
+      "version": "130.2.0",
+      "files": 224,
+      "handbookFiles": 58,
+      "bytes": 923499,
+      "sha256": "d5a2b4662ffcbdb5234cd99208699f93f762b8bf5cfe80a8585c2ac9cb970ae3",
+      "integrity": "sha512-EFFH+SXGOGjVtZDKK1Tl+OqlBonkq03/Xe5fbW0A1jJEp8xrlALnL9QWITF3Ybn7HcTn9C+fYVmBEgdXlKac4g=="
+    }
+  ]
+}

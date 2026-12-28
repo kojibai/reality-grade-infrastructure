@@ -1,0 +1,106 @@
+{
+  "schema": "receiz.standalone.offline-runtime-qualification.v1",
+  "release": "132.0.0",
+  "sourceCommit": "59b0732232814dad1054c98a5d51a97275f37d64",
+  "verifierSha256": "32aa4e576f76439bdc8e063971829101be11a93cfbfb30657042d88b9b3218b1",
+  "runs": [
+    {
+      "engine": "chromium",
+      "version": "159.0.8154.113",
+      "network": "Offline before navigation, HTTP(S) and service workers blocked",
+      "checks": [
+        {
+          "input": "handoff-example.receized.txt",
+          "bytes": 4223,
+          "sha256": "4978545a2e2a65d2bbd5d4244dd6060a7de93128c67bd85e0007d08a066c58f1",
+          "result": "Verified",
+          "httpRequests": 0,
+          "verified": true
+        },
+        {
+          "input": "invalid.txt",
+          "bytes": 19,
+          "sha256": "4d591ac1d04cb6314e02c99506a043486d942e5faf4b19eab1a6e43466b37bc7",
+          "result": "Not verified",
+          "httpRequests": 0,
+          "verified": false
+        },
+        {
+          "input": "receipt.png",
+          "bytes": 72076,
+          "sha256": "ccd1f9c91703f4a1d8451906099f6c27598e80ff3d43282ece5c86b95ac63e69",
+          "result": "Verified",
+          "httpRequests": 0,
+          "verified": true
+        },
+        {
+          "input": "receiz_quick_start_guide.receized.pdf",
+          "bytes": 159452,
+          "sha256": "ce1baae479b16a6aacde9f736c846ec57b91d39775bf7469f581e7c6283783ad",
+          "result": "Verified",
+          "httpRequests": 0,
+          "verified": true
+        },
+        {
+          "input": "handoff-example.receized.txt",
+          "bytes": 4223,
+          "sha256": "4978545a2e2a65d2bbd5d4244dd6060a7de93128c67bd85e0007d08a066c58f1",
+          "result": "Verified",
+          "httpRequests": 0,
+          "verified": true
+        }
+      ],
+      "verifierSha256": "32aa4e576f76439bdc8e063971829101be11a93cfbfb30657042d88b9b3218b1",
+      "sourceCommit": "59b0732232814dad1054c98a5d51a97275f37d64"
+    },
+    {
+      "engine": "webkit",
+      "version": "26.5",
+      "network": "Local file, all HTTP(S) requests blocked from launch, service workers blocked",
+      "checks": [
+        {
+          "input": "handoff-example.receized.txt",
+          "bytes": 4223,
+          "sha256": "4978545a2e2a65d2bbd5d4244dd6060a7de93128c67bd85e0007d08a066c58f1",
+          "result": "Verified",
+          "httpRequests": 0,
+          "verified": true
+        },
+        {
+          "input": "invalid.txt",
+          "bytes": 19,
+          "sha256": "4d591ac1d04cb6314e02c99506a043486d942e5faf4b19eab1a6e43466b37bc7",
+          "result": "Not verified",
+          "httpRequests": 0,
+          "verified": false
+        },
+        {
+          "input": "receipt.png",
+          "bytes": 72076,
+          "sha256": "ccd1f9c91703f4a1d8451906099f6c27598e80ff3d43282ece5c86b95ac63e69",
+          "result": "Verified",
+          "httpRequests": 0,
+          "verified": true
+        },
+        {
+          "input": "receiz_quick_start_guide.receized.pdf",
+          "bytes": 159452,
+          "sha256": "ce1baae479b16a6aacde9f736c846ec57b91d39775bf7469f581e7c6283783ad",
+          "result": "Verified",
+          "httpRequests": 0,
+          "verified": true
+        },
+        {
+          "input": "handoff-example.receized.txt",
+          "bytes": 4223,
+          "sha256": "4978545a2e2a65d2bbd5d4244dd6060a7de93128c67bd85e0007d08a066c58f1",
+          "result": "Verified",
+          "httpRequests": 0,
+          "verified": true
+        }
+      ],
+      "verifierSha256": "32aa4e576f76439bdc8e063971829101be11a93cfbfb30657042d88b9b3218b1",
+      "sourceCommit": "59b0732232814dad1054c98a5d51a97275f37d64"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "receiz.disclosure.source.v1",
+  "disclosureVersion": "1.7.0",
+  "compatibleProductVersion": "131.0.0",
+  "productHistory": {
+    "repository": "https://github.com/kojibai/receiz_offline_verifier",
+    "tag": "v131.0.0",
+    "commit": "c3e7093c2df47bf89dcedd1200bbd95579500cc3",
+    "tagMeaning": "Required standalone tag at productHistory.commit. Verify both Git references before owner signing.",
+    "standaloneGitTag": "v131.0.0",
+    "canonicalProductRepository": "https://github.com/kojibai/receiz",
+    "tree": "c00c2e5cb2f5a1ae7601ca1a84740a202902b61c"
+  },
+  "previousDisclosure": {
+    "version": "1.6.0",
+    "commit": "21ac0e5899cf5936f0af13595c456907f9eb8364"
+  },
+  "scope": "Public disclosure inventory, captured endpoint evidence, selected public SDK documentation and existing read-only audit composition. Not a full private-code audit or exhaustive current primitive census.",
+  "receizSource": {
+    "repository": "https://github.com/kojibai/receiz",
+    "tag": "v131.0.0",
+    "commit": "aca579ade6c6e5e69ffb74a952284625d99300cb",
+    "tree": "0a6670026452130cba34ba876e64b8acb1f66328",
+    "inventory": "release/evidence/receiz-v131.0.0-source.json"
+  },
+  "standaloneImportSource": {
+    "commit": "aca579ade6c6e5e69ffb74a952284625d99300cb",
+    "tree": "0a6670026452130cba34ba876e64b8acb1f66328"
+  }
+}
